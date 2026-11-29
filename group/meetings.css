@@ -2,6 +2,29 @@
   padding-bottom: var(--space-section);
 }
 
+.meetings-title-row,
+.meeting-access-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+}
+
+.meeting-calendar-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  color: var(--muted);
+  font-size: var(--font-small);
+}
+
+.meeting-calendar-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.meetings-page .page-heading > p.meeting-access-actions,
 .meetings-page .page-heading > p.meeting-access-note {
   max-width: none;
 }

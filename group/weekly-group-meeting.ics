@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Cheng Research Group//Group Meetings//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:weekly-group-meeting@xiangran-cheng.github.io
+DTSTAMP:20261129T112206Z
+DTSTART:20261201T020000Z
+DTEND:20261201T033000Z
+RRULE:FREQ=WEEKLY;BYDAY=TU
+SUMMARY:Cheng Research Group Weekly Meeting
+DESCRIPTION:Open to anyone interested. See the agenda and meeting details a
+ t https://xiangran-cheng.github.io/group/meetings.html.
+LOCATION:https://meeting.dingtalk.com/j/F5V3kpxCSBT
+URL:https://xiangran-cheng.github.io/group/meetings.html
+END:VEVENT
+END:VCALENDAR

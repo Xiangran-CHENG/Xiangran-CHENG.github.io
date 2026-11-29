@@ -2,6 +2,10 @@
   padding-bottom: var(--space-section);
 }
 
+.meetings-page .page-heading > p.meeting-access-note {
+  max-width: none;
+}
+
 .meetings-section {
   border-top: 1px solid var(--line);
   padding-top: clamp(20px, 3vw, 36px);

@@ -70,25 +70,27 @@
 
     <section class="meetings-section" aria-labelledby="upcoming-title">
       <header class="meetings-section-heading">
-        <h2 id="upcoming-title">Upcoming agenda</h2>
+        <h2 id="upcoming-title">Latest agenda</h2>
         <p><time datetime="2026-12-08">Tuesday, 8 December 2026</time> · 10:00–11:30 (Beijing time)</p>
       </header>
       <div class="meeting-session">
         <h3>World Models for Automated Materials Synthesis</h3>
+        <p>A synthesis run reaches a point where an intermediate phase has formed. What happens next if we hold the temperature steady? What if we raise it? The question for a world model is whether it can use the observations so far and the proposed operation to predict which phases will form or disappear, and when.</p>
         <ol>
           <li>
             <p class="meeting-talk"><strong>Xingyu Chen</strong> · Dynamic World Modeling and Robot Skill Transfer</p>
-            <p>Drawing on <a href="https://arxiv.org/abs/2610.17625">4LC</a> and <a href="https://priorvla.github.io/">PriorVLA</a>, Chen will discuss how observations across time and viewpoints can represent a changing scene, and how vision–language–action models use pretrained knowledge to adapt to new robot manipulation tasks.</p>
+            <p><a href="https://arxiv.org/abs/2610.17625">4LC</a> reuses observations to generate views of a changing scene at specified times and viewpoints. <a href="https://priorvla.github.io/">PriorVLA</a> explores how a robot can draw on skills acquired during pretraining when learning a new manipulation task.</p>
           </li>
           <li>
             <p class="meeting-talk"><strong>Anyi Li</strong> · Approaches to World Modeling and Action Benchmarking for Automated Laboratories</p>
-            <p>Li will review the main approaches to world modeling and share progress on a benchmark for evaluating actions in automated laboratories.</p>
+            <p>Li reviews approaches to world modeling and presents work on an action benchmark for automated laboratories. For synthesis, an open question is how to pair a requested heating program and the measured temperature history with subsequent observations to evaluate a model’s predictions.</p>
           </li>
           <li>
             <p class="meeting-talk"><strong>Minghui Yan</strong> · Modeling Materials Synthesis with Time-Resolved Synchrotron Data</p>
-            <p>Yan will discuss how time-resolved synchrotron measurements track phase evolution during synthesis and how to represent the material at successive stages to model that evolution.</p>
+            <p>Yan’s work uses time-resolved synchrotron measurements to track phase evolution during synthesis. In a prediction test, the measurements before an operation could help estimate the current phases. The measurements after it could reveal whether a predicted intermediate appeared or disappeared at the expected time.</p>
           </li>
         </ol>
+        <p><strong>Discussion question</strong> · On held-out runs with similar starting phase compositions, does knowing the next operation improve phase predictions over extrapolating the observed trend alone?</p>
         <p>Students are welcome to share recent research progress, questions, or topics for discussion.</p>
       </div>
     </section>

@@ -1,14 +1,14 @@
 /* Shared reading rows keep the research framework aligned as titles wrap. */
 .research-overview {
   --exchange-width: clamp(104px, 7.5vw, 120px);
-  --framework-background: #0b1f33;
-  --framework-surface: #102a43;
-  --framework-agent-surface: #14324c;
+  --framework-background: #0c203b;
+  --framework-surface: #122d51;
+  --framework-agent-surface: #15355c;
   --framework-ink: #fff;
   --framework-body: #d3dfea;
-  --framework-forward: #93c9f0;
+  --framework-forward: #a6d2ff;
   --framework-return: #f2c767;
-  --framework-line: #3b546b;
+  --framework-line: #375983;
   --framework-connector: #7193ad;
   padding: clamp(20px, 2.3vw, 36px);
   background: var(--framework-background);
@@ -47,6 +47,9 @@
   text-wrap: balance;
 }
 .framework-node h2 { margin-top: 14px; }
+.research-overview h2 a span { color: var(--framework-forward); font-family: "Segoe UI", sans-serif; }
+.research-overview h2 a:hover { color: var(--framework-forward); }
+.research-overview a:focus-visible { outline-color: var(--framework-forward); }
 .framework-node p {
   margin: 16px 0 24px;
   font-size: clamp(1.0625rem, .9rem + .2vw, 1.125rem);
@@ -109,7 +112,7 @@
   line-height: 1.6;
   color: var(--framework-body);
 }
-@media (max-width: 1200px) {
+@media (max-width: 1120px) {
   .framework-directions { grid-template-columns: minmax(0, 1fr); grid-template-rows: none; }
   .framework-node { display: flex; flex-direction: column; grid-row: auto; }
   .framework-node h2 { text-wrap: initial; }

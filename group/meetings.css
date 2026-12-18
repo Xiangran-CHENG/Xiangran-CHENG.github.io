@@ -21,8 +21,16 @@
   gap: 8px 20px;
 }
 
+.meeting-access-actions .home-button {
+  background: var(--accent);
+  color: #fff;
+  border-color: var(--accent);
+}
+.meeting-access-actions .home-button:hover { background: var(--dark); }
+.meeting-access-actions > span { color: var(--ink); font-weight: 600; }
+
 .meeting-calendar {
-  width: 268px;
+  width: 294px;
   max-width: 100%;
   padding: 10px 12px 12px;
   border: 1px solid var(--line);
@@ -68,7 +76,7 @@
   table-layout: fixed;
   border-collapse: collapse;
   text-align: center;
-  font-size: .78rem;
+  font-size: .86rem;
   font-variant-numeric: tabular-nums;
 }
 
@@ -97,7 +105,7 @@
 }
 
 .meeting-calendar :is(.meeting-calendar-day, .meeting-calendar-key).is-posted {
-  background: var(--ink);
+  background: var(--accent);
   color: #fff;
 }
 
@@ -106,7 +114,7 @@
 }
 
 .meeting-calendar :is(.meeting-calendar-day, .meeting-calendar-key).is-regular {
-  border-color: var(--muted);
+  border-color: #809bcc;
 }
 
 .meeting-calendar :is(a, button):focus-visible {
@@ -119,7 +127,7 @@
   gap: 4px 12px;
   margin-top: 8px;
   color: var(--muted);
-  font-size: .7rem;
+  font-size: .78rem;
   line-height: 1.4;
 }
 
@@ -165,7 +173,9 @@
 }
 
 .meeting-entry-heading h3 {
-  font-size: var(--font-body);
+  color: var(--ink);
+  font-size: var(--font-card);
+  margin-bottom: 5px;
 }
 
 .meeting-entry + .meeting-entry {
@@ -219,4 +229,17 @@
   .meeting-agenda {
     grid-template-columns: minmax(0, 1fr);
   }
+}
+
+.meeting-session ol { margin: 0 0 20px; padding-left: 1.5em; }
+.meeting-session ol > li { padding-left: .35em; }
+.meeting-session ol > li::marker { color: var(--accent); font-weight: 600; }
+.meeting-session ol > li + li { margin-top: 22px; }
+.meeting-session a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.meeting-talk strong { color: var(--accent); }
+.meeting-entry:target .meeting-entry-heading h3 { color: var(--accent); }
+.meeting-session h4 { color: #24466c; }
+@media (max-width: 760px) {
+  .meeting-calendar { justify-self: center; width: min(100%, 368px); }
+  .meeting-access-actions { gap: 14px; }
 }

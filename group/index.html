@@ -3,22 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
-  <meta name="description" content="Build the materials we need. Cheng Research Group develops AI for predictive synthesis science, connecting material design with formation pathways, reliable synthesis and experimentally verified function.">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="At Beijing Zhongguancun Academy, the Cheng Research Group combines physical models, machine learning and in situ measurements to study materials synthesis and energy storage.">
   <title>Cheng Research Group | AI for Materials Synthesis</title>
   <link rel="canonical" href="https://xiangran-cheng.github.io/group/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Cheng Research Group | AI for Materials Synthesis">
-  <meta property="og:description" content="Our place in materials science: connecting design with physical realization through AI, formation mechanisms and experimental feedback.">
+  <meta property="og:description" content="How do precursors and processing conditions shape a material’s formation pathway? Explore our research on synthesis, structure and energy materials.">
   <meta property="og:url" content="https://xiangran-cheng.github.io/group/">
   <meta property="og:image" content="https://xiangran-cheng.github.io/assets/materials-core-philosophy-2026.png">
   <meta property="og:image:alt" content="Build the materials we need: societal needs, material targets, synthesis pathways and functional validation connected by AI, physical mechanisms and experimental feedback">
-  <link rel="icon" href="favicon.svg?v=5" type="image/svg+xml">
+  <link rel="icon" href="favicon.svg?v=6" type="image/svg+xml">
   <link rel="preload" href="../assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="group.css?v=13">
-  <link rel="stylesheet" href="home.css?v=44">
+  <link rel="stylesheet" href="group.css?v=14">
+  <link rel="stylesheet" href="home.css?v=45">
   <script src="group.js?v=6" defer></script>
+  <script src="crystal.js?v=1" defer></script>
   <script src="home.js?v=5" defer></script>
 </head>
 <body class="group-page home-page" data-page="home">
@@ -41,138 +42,122 @@
     <section class="home-hero" id="vision" aria-labelledby="vision-title">
       <div class="container vision-layout">
         <div class="vision-text">
-          <div class="vision-heading">
-            <h1 id="vision-title">Toward Predictive Materials Synthesis</h1>
-          </div>
-          <div class="vision-copy">
-            <p class="vision-statement">We study how energy landscapes and mass transport govern structural and chemical transformations across scales. By integrating data science, computational modeling and in situ characterization, we aim to understand and predict nonequilibrium synthesis pathways and guide the precise synthesis of target materials.</p>
+          <p class="institution">Beijing Zhongguancun Academy</p>
+          <h1 id="vision-title">Toward predictive materials synthesis</h1>
+          <p class="vision-statement">We combine machine learning, physical models and in situ measurements to study how materials form. Our goal is to predict which phases appear, in what order, and how that sequence changes with the precursors and heating schedule.</p>
+          <div class="vision-links">
+            <a class="home-button" href="research.html">Explore research <span aria-hidden="true">→</span></a>
+            <a class="home-text-link" href="publications.html">Publications <span aria-hidden="true">↗</span></a>
           </div>
         </div>
-        <figure class="vision-figure philosophy-figure" id="core-philosophy" aria-labelledby="philosophy-caption-title" data-artwork-title="Build the materials we need." data-artwork-caption="Societal needs → material targets → synthesis pathways → functional validation. Conceptual illustration.">
-          <a class="philosophy-image" href="../assets/materials-vision-transparent-2026.png" data-artwork-preview aria-haspopup="dialog" aria-label="Enlarge our research philosophy illustration">
-            <img src="../assets/materials-vision-transparent-2026.png" width="1672" height="941" alt="Societal needs guide material targets; the central synthesis pathway links precursors, intermediate states and a target material, with a competing-phase branch. Functional validation and experimental feedback connect AI, physical mechanisms and experiments to new research decisions." fetchpriority="high" decoding="async">
-            <span class="vision-enlarge" aria-hidden="true">↗</span>
-          </a>
-          <figcaption class="home-visually-hidden">
-            <h3 id="philosophy-caption-title">From material targets to experimental reality.</h3><p>Conceptual illustration of our research vision. AI, physical mechanisms and experimental feedback connect material targets with synthesis pathways and functional validation.</p>
+        <noscript><a href="#core-philosophy"><img src="../assets/synthesis-framework-2026.png" width="1534" height="1025" alt="Competing material formation pathways and processing conditions."></a></noscript>
+        <figure class="crystal" data-crystal aria-labelledby="structure-name">
+          <div class="crystal-field">
+            <canvas tabindex="0" role="img" aria-label="Layered lithium cobalt oxide. Lithium ions lie between layers of edge-sharing cobalt–oxygen octahedra. Drag or use the arrow keys to rotate."></canvas>
+            <div class="crystal-help">
+              <span>Drag to rotate</span>
+              <button type="button" aria-label="Reset crystal orientation" title="Reset view">↺</button>
+            </div>
+          </div>
+          <figcaption>
+            <a href="https://doi.org/10.1016/j.jcrysgro.2011.07.024" id="structure-name" title="Crystal structure reference, Table 2" aria-label="Layered LiCoO₂. View the crystallographic source, Table 2">Layered LiCoO₂ <span aria-hidden="true">↗</span></a>
+            <span class="atom-key"><span>Li</span><span>Co</span><span>O</span></span>
           </figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="big-picture" id="big-picture" aria-labelledby="big-picture-title">
-      <div class="container home-section">
-        <div class="home-section-intro">
-          <p class="home-kicker">THE BIG PICTURE</p>
-          <div>
-            <h2 id="big-picture-title">From material design to experimental reality.</h2>
-          </div>
-        </div>
-
-        <figure class="materials-map" aria-labelledby="materials-map-title">
-          <p class="home-kicker narrative-step">THE MATERIALS DEVELOPMENT PARADIGM</p>
-          <h3 class="home-visually-hidden" id="materials-map-title">Connect making, structure and function.</h3>
-          <div class="map-direction"><div class="map-direction-copy"><strong>Forward prediction</strong><span>From synthesis choices to material performance</span></div><span class="map-direction-arrow" aria-hidden="true">→</span></div>
-          <ol class="materials-chain" aria-label="Synthesis, structure, properties and performance relationships">
-            <li class="map-focus"><span class="map-tag">SYNTHESIS CHOICES</span><h4>Synthesis &amp; processing</h4><p>Precursors, reaction pathways and conditions</p><a href="#synthesis-gap">Can we make it reliably? <span aria-hidden="true">↓</span></a></li>
-            <li><span class="map-tag">MATERIAL STATE</span><h4>Composition &amp; structure</h4><p>Phases, defects, interfaces and microstructure</p></li>
-            <li><span class="map-tag">MATERIAL RESPONSE</span><h4>Properties</h4><p>Transport, stability and response to fields</p></li>
-            <li><span class="map-tag">APPLICATION NEEDS</span><h4>Performance in use</h4><p>Function, efficiency and reliability</p></li>
-          </ol>
-          <div class="map-direction map-inverse"><div class="map-direction-copy"><strong>Inverse design</strong><span>From desired performance to candidate materials and proposed routes</span></div><span class="map-direction-arrow" aria-hidden="true">←</span></div>
-        </figure>
-
-        <div class="gap-intro" id="synthesis-gap">
-          <div class="gap-layout">
-            <figure class="synthesis-framework">
-              <a href="../assets/synthesis-framework-2026.png" aria-label="View the materials synthesis framework"><img src="../assets/synthesis-framework-2026.png" width="1534" height="1025" alt="Phase diagrams, competing reaction pathways and processing controls illustrate the thermodynamic and kinetic factors that shape materials synthesis." loading="lazy" decoding="async"></a>
-            </figure>
-            <div class="gap-copy">
-              <p class="gap-question">Thermodynamics and kinetics explain material formation. Process control uses this understanding to guide synthesis.</p>
-              <dl class="gap-levels">
-                <div>
-                  <dt>01 · Thermodynamic accessibility</dt>
-                  <dd>Which phases and transformations are thermodynamically favored under synthesis conditions?</dd>
-                </div>
-                <div>
-                  <dt>02 · Kinetic selectivity</dt>
-                  <dd>How do kinetic barriers and transport shape the pathways and timescales of material formation?</dd>
-                </div>
-                <div>
-                  <dt>03 · Process control</dt>
-                  <dd>How can we design and control synthesis conditions to obtain materials with desired structures and properties?</dd>
-                </div>
-              </dl>
-            </div>
-          </div>
-        </div>
+    <section class="container topics" id="our-research" aria-labelledby="topic-title">
+      <h2 id="topic-title">Research directions</h2>
+      <div class="topic-grid">
+        <a href="research.html#synthesis" class="topic">
+          <svg viewBox="0 0 52 52" width="45" height="45" aria-hidden="true"><path d="M4 6v38h45M6 33c8 0 9-20 17-20s8 24 24 24"/><path class="secondary" d="M6 33c8 0 8-8 14-8s6 5 10 5 6-13 17-13" stroke-dasharray="3 4"/><circle cx="23" cy="13" r="3"/><circle cx="45" cy="37" r="3"/></svg>
+          <h3>Synthesis pathways <span aria-hidden="true">↗</span></h3>
+          <p>Which intermediate phases form, and when can a competing phase take over?</p>
+        </a>
+        <a href="research.html#multiphysics" class="topic">
+          <svg viewBox="0 0 52 52" width="45" height="45" aria-hidden="true"><path d="m26 3 19 11v23L26 48 7 37V14L26 3Zm0 45V25L7 14m19 11 19-11"/><path class="secondary" d="M7 37 26 26l19 11M26 3v22" stroke-dasharray="3 4"/><circle cx="26" cy="25" r="3.5"/><circle cx="7" cy="14" r="2.6"/><circle cx="45" cy="14" r="2.6"/><circle cx="26" cy="48" r="2.6"/></svg>
+          <h3>Structure &amp; properties <span aria-hidden="true">↗</span></h3>
+          <p>How do interfaces, defects and domains affect transport and mechanical response?</p>
+        </a>
+        <a href="research.html#energy-materials" class="topic">
+          <svg viewBox="0 0 52 52" width="45" height="45" aria-hidden="true"><path d="m4 15 22-11 22 11-22 11L4 15zm0 10 22 11 22-11M4 35l22 11 22-11"/><path class="secondary" d="M15 10l22 11m-22 0 22-11M26 26v20" stroke-dasharray="3 4"/></svg>
+          <h3>Energy materials <span aria-hidden="true">↗</span></h3>
+          <p>Which electrolytes combine fast ion transport with stable battery interfaces?</p>
+        </a>
+        <a href="research.html#autonomous-lab" class="topic">
+          <svg viewBox="0 0 52 52" width="45" height="45" aria-hidden="true"><path d="m10 13 15 12L40 9M25 25l17 12M25 25l-12 16"/><path class="secondary" d="M10 13 40 9l2 28-29 4L10 13Z" stroke-dasharray="3 4"/><circle cx="10" cy="13" r="4"/><circle cx="40" cy="9" r="4"/><circle cx="42" cy="37" r="4"/><circle cx="13" cy="41" r="4"/><circle cx="25" cy="25" r="5"/></svg>
+          <h3>Scientific agents <span aria-hidden="true">↗</span></h3>
+          <p>How can software compare hypotheses and propose the next experiment for review?</p>
+        </a>
       </div>
     </section>
 
-    <section class="mission-section approach-section" id="mission" aria-labelledby="approach-title">
-      <div class="home-section container">
-        <div class="home-section-intro" id="about">
-          <p class="home-kicker">OUR APPROACH</p>
-          <h2 id="approach-title">Connecting data, models and experiments.</h2>
-          <p class="approach-intro">Three complementary approaches address thermodynamics, kinetics and process control together, connecting an understanding of material formation with synthesis decisions.</p>
-        </div>
-
-        <div class="approach-methods" id="our-research" role="group" aria-label="Three complementary research approaches">
-          <article class="approach-method" aria-labelledby="data-science-title">
-            <p class="method-role">LEARN FROM EVIDENCE</p>
-            <h3 id="data-science-title">Data science</h3>
-            <p>Extract knowledge from literature, computation and experiments. Identify material states, learn synthesis relationships and generate predictions that can be tested.</p>
-          </article>
-          <article class="approach-method" aria-labelledby="modeling-title">
-            <p class="method-role">EXPLAIN AND PREDICT</p>
-            <h3 id="modeling-title">Computational modeling</h3>
-            <p>Build thermodynamic and kinetic models to explain reaction driving forces, mass transport and structural evolution, and predict how materials form under different conditions.</p>
-          </article>
-          <article class="approach-method" aria-labelledby="characterization-title">
-            <p class="method-role">OBSERVE AND TEST</p>
-            <h3 id="characterization-title">In situ characterization &amp; experimental validation</h3>
-            <p>Observe changes during synthesis, distinguish competing mechanisms and test predictions. Verify that the target material forms and exhibits the intended properties.</p>
-          </article>
-        </div>
-
-        <div class="approach-cycle" id="research-strategy" aria-labelledby="cycle-title">
-          <div class="cycle-copy">
-            <p class="home-kicker">A CONNECTED RESEARCH CYCLE</p>
-            <h3 id="cycle-title">From observations to synthesis decisions.</h3>
-            <ol class="cycle-steps" aria-label="Feedback between evidence, predictions and experiments">
-              <li><strong>Evidence constrains models.</strong><p>Connect literature knowledge, computed data and time-resolved measurements to identify material states and test assumptions.</p></li>
-              <li><strong>Models make testable predictions.</strong><p>Predict competing pathways and phase evolution, and identify synthesis conditions for experimental evaluation.</p></li>
-              <li><strong>Experiments refine the next decision.</strong><p>Compare predictions with measurements, distinguish competing explanations and use the results to update models and guide the next experiment.</p></li>
-            </ol>
-            <p class="cycle-feedback"><span aria-hidden="true">↺</span> New evidence updates models and synthesis decisions.</p>
+    <section class="research-method" id="big-picture" aria-labelledby="big-picture-title">
+      <div class="container">
+        <div class="method-row" id="about">
+          <div class="method-copy">
+            <p class="eyebrow">Research focus</p>
+            <h2 id="big-picture-title">Can we make the material we design?</h2>
+            <p>Two samples with the same nominal composition can follow different reaction paths. Our goal is to identify which synthesis routes favor the target phase and how reproducibly they deliver the intended properties.</p>
+            <p id="materials-map-title">We work in both directions. Forward models relate processing to structure and performance. Inverse design starts with a required function and suggests candidate materials and routes to test.</p>
+            <a class="home-text-link" href="research.html#synthesis">Synthesis mechanisms <span aria-hidden="true">→</span></a>
           </div>
-          <figure class="strategy-figure synthesis-figure" aria-label="Feedback between observations, models and synthesis decisions" data-artwork-theme="navy" data-artwork-title="Connecting observations, models and synthesis decisions" data-artwork-caption="Illustrative research workflow. Observations inform models; predictions guide experiments; new evidence updates models and synthesis decisions. Curves and diffraction patterns are schematic.">
-            <a class="synthesis-preview" href="../assets/synthesis-science-navy.svg" data-artwork-preview aria-haspopup="dialog" aria-label="Enlarge our synthesis science diagram">
-              <picture>
-                <source media="print" srcset="../assets/synthesis-science-transparent.svg" width="1100" height="850">
-                <source media="(max-width: 760px)" srcset="../assets/synthesis-science-navy-mobile.svg" width="600" height="960">
-                <img src="../assets/synthesis-science-navy.svg" width="1100" height="850" alt="Synthesis conditions shape competing formation pathways. Time-resolved observations constrain AI and physical models, whose predictions guide further synthesis conditions. The curves and diffraction patterns are illustrative." loading="lazy" decoding="async">
-              </picture>
-              <span class="diagram-enlarge" aria-hidden="true">View diagram <span>↗</span></span>
+        <figure class="philosophy-figure diagram" id="core-philosophy" aria-labelledby="philosophy-caption-title" data-artwork-title="Build the materials we need." data-artwork-caption="Societal needs → material targets → synthesis pathways → functional validation. Conceptual illustration.">
+          <a class="diagram-preview" href="../assets/materials-vision-transparent-2026.png" data-artwork-preview aria-haspopup="dialog" aria-label="Enlarge our research philosophy illustration">
+            <img src="../assets/materials-vision-transparent-2026.png" width="1672" height="941" alt="Societal needs guide material targets; the central synthesis pathway links precursors, intermediate states and a target material, with a competing-phase branch. Functional validation and experimental feedback connect AI, physical mechanisms and experiments to new research decisions." loading="lazy" decoding="async">
+            <span class="zoom-label" aria-hidden="true">View diagram ↗</span>
+          </a>
+          <figcaption id="philosophy-caption-title">Conceptual pathway from a materials target to experimental validation.</figcaption>
+        </figure>
+        </div>
+        <div class="method-row" id="synthesis-gap">
+          <div class="method-copy">
+            <p class="eyebrow" id="modeling-title">Physical models</p>
+            <h2>What selects a reaction pathway?</h2>
+            <dl>
+              <dt>Thermodynamic accessibility</dt>
+              <dd>Which phases are favored at the chosen temperature and composition?</dd>
+              <dt>Kinetic selectivity</dt>
+              <dd>How do nucleation barriers, diffusion and growth affect the sequence of phases?</dd>
+              <dt>Process control</dt>
+              <dd>Which precursors, heating rates and dwell times favor the target over competing products?</dd>
+            </dl>
+          </div>
+          <figure class="diagram synthesis-framework" data-artwork-theme="light" data-artwork-title="Thermodynamics, kinetics and process control" data-artwork-caption="Conceptual illustration of phase stability, competing pathways and experimental controls.">
+            <a class="diagram-preview" href="../assets/synthesis-framework-2026.png" data-artwork-preview aria-haspopup="dialog" aria-label="Enlarge the synthesis framework">
+              <img src="../assets/synthesis-framework-2026.png" width="1534" height="1025" alt="Phase diagrams, competing reaction pathways and processing controls illustrate the thermodynamic and kinetic factors that shape materials synthesis." loading="lazy" decoding="async">
+              <span class="zoom-label" aria-hidden="true">View diagram ↗</span>
             </a>
+            <figcaption>Thermodynamic and kinetic constraints on synthesis, shown schematically.</figcaption>
           </figure>
         </div>
-
-        <div class="approach-context">
-          <div>
-            <h3>Measuring progress</h3>
-            <p>Predictive accuracy under new conditions, reproducible target formation and experimentally verified function. Energy storage and conversion provide application contexts for defining targets and testing performance.</p>
+        <div class="method-row" id="mission">
+          <div class="method-copy" id="research-strategy">
+            <p class="eyebrow" id="characterization-title">Experimental tests</p>
+            <h2 id="approach-title">How do we test a prediction?</h2>
+            <p id="cycle-title">Suppose an intermediate phase has just appeared. Will it persist if we hold the temperature steady? What if we increase it?</p>
+            <p id="data-science-title">We use time-resolved measurements to estimate the state before a change in conditions. To test the model, we compare the predicted sequence and timing of phase changes with later observations from experiments excluded from training.</p>
+            <p>In energy storage, the next test is whether the resulting structure supports ion transport and stable interfaces during cycling.</p>
+            <a class="home-text-link" href="research.html#energy-materials">Energy materials projects <span aria-hidden="true">→</span></a>
           </div>
-          <div>
-            <h3>Scientific agents as research tools</h3>
-            <p>We are developing tools that connect literature evidence, multimodal analysis and study planning across the research cycle.</p>
-          </div>
+        <figure class="strategy-figure diagram" aria-label="Feedback between observations, models and synthesis decisions" data-artwork-theme="navy" data-artwork-title="Connecting observations, models and synthesis decisions" data-artwork-caption="Illustrative research workflow. Observations inform models; predictions guide experiments; new evidence updates models and synthesis decisions. Curves and diffraction patterns are schematic.">
+          <a class="diagram-preview" href="../assets/synthesis-science-navy.svg" data-artwork-preview aria-haspopup="dialog" aria-label="Enlarge our synthesis science diagram">
+            <picture>
+              <source media="print" srcset="../assets/synthesis-science-transparent.svg" width="1100" height="850">
+              <source media="(max-width: 760px)" srcset="../assets/synthesis-science-navy-mobile.svg" width="600" height="960">
+              <img src="../assets/synthesis-science-navy.svg" width="1100" height="850" alt="Synthesis conditions shape competing formation pathways. Time-resolved observations constrain AI and physical models, whose predictions guide further synthesis conditions. The curves and diffraction patterns are illustrative." loading="lazy" decoding="async">
+            </picture>
+            <span class="zoom-label" aria-hidden="true">View diagram <span>↗</span></span>
+          </a>
+          <figcaption>Schematic reaction pathways and diffraction patterns.</figcaption>
+        </figure>
         </div>
       </div>
     </section>
   </main>
   <dialog class="artwork-viewer" aria-labelledby="artwork-viewer-title" aria-describedby="artwork-viewer-caption">
-    <div class="artwork-viewer-header"><h2 id="artwork-viewer-title">Build the materials we need.</h2><div><button class="artwork-zoom" type="button">Zoom in</button><button class="artwork-close" type="button" aria-label="Close illustration" autofocus>Close <span aria-hidden="true">×</span></button></div></div>
+    <div class="artwork-viewer-header"><h2 id="artwork-viewer-title">Synthesis pathways</h2><div><button class="artwork-zoom" type="button">Zoom in</button><button class="artwork-close" type="button" aria-label="Close illustration" autofocus>Close <span aria-hidden="true">×</span></button></div></div>
     <div class="artwork-stage" tabindex="0" role="region" aria-label="Illustration preview; scroll to explore when zoomed"><img width="1672" height="941" alt=""></div>
     <div class="artwork-viewer-footer"><p id="artwork-viewer-caption">Societal needs → material targets → synthesis pathways → functional validation. Conceptual illustration.</p><a href="../assets/materials-vision-transparent-2026.png" target="_blank" rel="noopener">Open original <span aria-hidden="true">↗</span></a></div>
   </dialog>

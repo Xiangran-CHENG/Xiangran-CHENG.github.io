@@ -6,11 +6,36 @@
 }
 .publications-intro { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 32px; }
 .scholar-entry { text-align: right; }
-.scholar-button { background: var(--dark); color: white; border-color: var(--dark); }
-.scholar-button:hover { background: #333; border-color: #333; color: white; }
+.scholar-button { background: var(--accent); color: white; border-color: var(--accent); }
+.scholar-button:hover { background: var(--dark); border-color: var(--dark); color: white; }
 
-.publication-years { display: flex; align-items: center; flex-wrap: wrap; gap: 8px clamp(20px, 2.5vw, 40px); padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); font-size: var(--font-body); }
-.publication-years > span { color: var(--muted); margin-right: auto; font-size: var(--font-small); }
+.publication-tools {
+  border-block: 1px solid var(--line);
+  padding-block: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+}
+.paper-search { flex: 1 1 335px; max-width: 480px; }
+.paper-search input {
+  font: inherit;
+  font-size: 1rem;
+  width: 100%;
+  border: 1px solid #b1c3da;
+  background: #fbfdff;
+  color: var(--ink);
+  padding: 9px 14px;
+  border-radius: var(--radius);
+}
+.paper-search input::placeholder { color: #596d84; }
+.paper-search input:focus { outline: 2px solid var(--accent); outline-offset: 2px; }
+.publication-years { display: flex; align-items: center; flex-wrap: wrap; gap: 4px clamp(16px, 2.3vw, 40px); font-size: var(--font-body); }
+.search-count { margin-top: 18px; color: var(--accent); font-weight: 600; }
+.publication-year[hidden], .paper[hidden] { display: none; }
+.paper:target { background: #f1f6ff; box-shadow: 12px 0 #f1f6ff, -12px 0 #f1f6ff; }
+.paper-authors .group-author { color: var(--ink); font-weight: 600; }
 .publication-years a { display: inline-flex; align-items: center; justify-content: center; min-width: 48px; min-height: 44px; padding: 6px 2px; color: var(--accent); font-variant-numeric: tabular-nums; border-bottom: 1px solid transparent; }
 .publication-years a:hover { border-bottom-color: var(--accent); }
 .authorship-legend { display: flex; flex-wrap: wrap; gap: 6px 28px; padding-top: 18px; color: var(--muted); font-size: var(--font-caption); line-height: 1.7; }
@@ -29,7 +54,6 @@
 .paper h3 sup { font-size: .65em; line-height: 0; vertical-align: super; }
 .paper-arrow { color: var(--accent); font-size: .8em; font-weight: 400; white-space: nowrap; margin-left: 7px; }
 .paper-authors { max-width: none; font-size: var(--font-small); color: var(--muted); margin-top: 12px; line-height: 1.8; overflow-wrap: anywhere; }
-.paper-authors strong { color: var(--ink); font-weight: 600; }
 .paper-authors sup { font-size: .75em; line-height: 0; vertical-align: super; margin-left: 1px; color: var(--ink); }
 .paper-authors .author { display: inline-block; max-width: 100%; }
 .paper-citation { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; max-width: 106ch; font-size: var(--font-body); line-height: 1.65; margin-top: 10px; }
@@ -55,9 +79,9 @@
 @media (max-width: 540px) {
   .publications-intro { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .scholar-entry { text-align: left; }
-  .publication-years { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px 16px; padding: 16px 0; }
-  .publication-years > span { grid-column: 1 / -1; margin: 0 0 4px; }
-  .publication-years a { justify-self: start; }
+  .publication-years { width: 100%; justify-content: space-between; gap: 4px; font-size: .9rem; }
+  .publication-years a { min-width: 0; min-height: 36px; }
+  .paper-search input { font-size: .94rem; }
   .authorship-legend { gap: 4px 20px; }
   .paper-citation { gap: 4px 12px; }
 }
@@ -66,7 +90,7 @@
 }
 @media print {
   .publications-main { --year-column: 80px; --year-gap: 20px; }
-  .publication-years, .scholar-entry, .site-footer { display: none; }
+  .publication-tools, .search-count, .scholar-entry, .site-footer { display: none; }
   .publications-intro { padding-block: 20px; }
   .publications-intro h1 { font-size: 2.5rem; }
   .publication-year { padding-top: 22px; grid-template-columns: var(--year-column) minmax(0, 1fr); gap: var(--year-gap); break-inside: auto; }

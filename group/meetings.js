@@ -29,6 +29,8 @@
 
   const dateParts = Object.fromEntries(beijingDateFormat.formatToParts(new Date()).map(({ type, value }) => [type, value]));
   const today = [dateParts.year, dateParts.month, dateParts.day].join("-");
+  const title = document.getElementById("upcoming-title");
+  if (title && upcoming) title.textContent = upcoming >= today ? "Upcoming agenda" : "Latest agenda";
   const earliestMonth = [today, ...posted.keys()].sort()[0].slice(0, 7);
   const initialDate = upcoming >= today ? upcoming : today;
   const month = new Date(initialDate.slice(0, 7) + "-01T00:00:00Z");
